@@ -1,0 +1,389 @@
+18 TEAMS.
+DOUBLE ROUND ROBIN + EQUALITY + MANCHESTER CONSTRAINS (1,2) + LIVERPOOL (3,4) + LONDON 1 (5,6)  prob += h[5][r] + h[6][r]  <= 1
+
+
+Result - Optimal solution found
+
+Objective value:                0.00000000
+Enumerated nodes:               11613
+Total iterations:               21604457
+Time (CPU seconds):             6512.84
+Time (Wallclock seconds):       6512.81
+
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       6513.03   (Wallclock seconds):       6513.00
+
+Status: Optimal
+Round 1
+  Aston Villa vs Leicester City
+  Manchester United vs West Ham United
+  Liverpool vs Nottingham Forest
+  Brentford vs Arsenal
+  Tottenham Hotspur vs Manchester City
+  Bournemouth vs Crystal Palace
+  Brighton & Hove Albion vs Fulham
+  Ipswich Town vs Everton
+  Newcastle United vs Chelsea
+
+Round 2
+  Manchester City vs Newcastle United
+  Everton vs Bournemouth
+  Chelsea vs Tottenham Hotspur
+  Fulham vs Brentford
+  West Ham United vs Ipswich Town
+  Arsenal vs Manchester United
+  Crystal Palace vs Brighton & Hove Albion
+  Leicester City vs Liverpool
+  Nottingham Forest vs Aston Villa
+
+Round 3
+  Manchester City vs Crystal Palace
+  Everton vs Manchester United
+  Brentford vs Leicester City
+  Fulham vs Tottenham Hotspur
+  West Ham United vs Liverpool
+  Arsenal vs Brighton & Hove Albion
+  Bournemouth vs Aston Villa
+  Ipswich Town vs Chelsea
+  Newcastle United vs Nottingham Forest
+
+Round 4
+  Aston Villa vs Manchester City
+  Manchester United vs Fulham
+  Liverpool vs Ipswich Town
+  Chelsea vs Leicester City
+  Tottenham Hotspur vs Everton
+  Brighton & Hove Albion vs Bournemouth
+  Crystal Palace vs Arsenal
+  Newcastle United vs West Ham United
+  Nottingham Forest vs Brentford
+
+Round 5
+  Aston Villa vs Everton
+  Manchester City vs Chelsea
+  Liverpool vs Newcastle United
+  Brentford vs Brighton & Hove Albion
+  Fulham vs West Ham United
+  Arsenal vs Tottenham Hotspur
+  Bournemouth vs Ipswich Town
+  Leicester City vs Crystal Palace
+  Nottingham Forest vs Manchester United
+
+Round 6
+  Manchester United vs Aston Villa
+  Everton vs Brentford
+  Chelsea vs Liverpool
+  Fulham vs Bournemouth
+  Tottenham Hotspur vs Crystal Palace
+  West Ham United vs Nottingham Forest
+  Brighton & Hove Albion vs Newcastle United
+  Ipswich Town vs Manchester City
+  Leicester City vs Arsenal
+
+Round 7
+  Manchester City vs Fulham
+  Liverpool vs Tottenham Hotspur
+  Brentford vs West Ham United
+  Arsenal vs Everton
+  Bournemouth vs Leicester City
+  Crystal Palace vs Manchester United
+  Ipswich Town vs Brighton & Hove Albion
+  Newcastle United vs Aston Villa
+  Nottingham Forest vs Chelsea
+
+Round 8
+  Aston Villa vs Ipswich Town
+  Manchester City vs Nottingham Forest
+  Everton vs Crystal Palace
+  Brentford vs Manchester United
+  Fulham vs Leicester City
+  Tottenham Hotspur vs Newcastle United
+  Arsenal vs West Ham United
+  Bournemouth vs Liverpool
+  Brighton & Hove Albion vs Chelsea
+
+Round 9
+  Manchester United vs Bournemouth
+  Liverpool vs Manchester City
+  Chelsea vs Brentford
+  Tottenham Hotspur vs Brighton & Hove Albion
+  West Ham United vs Aston Villa
+  Crystal Palace vs Fulham
+  Ipswich Town vs Arsenal
+  Leicester City vs Newcastle United
+  Nottingham Forest vs Everton
+
+Round 10
+  Aston Villa vs Brentford
+  Manchester City vs Arsenal
+  Liverpool vs Crystal Palace
+  Chelsea vs Bournemouth
+  Fulham vs Everton
+  Ipswich Town vs Tottenham Hotspur
+  Leicester City vs West Ham United
+  Newcastle United vs Manchester United
+  Nottingham Forest vs Brighton & Hove Albion
+
+Round 11
+  Aston Villa vs Fulham
+  Manchester United vs Leicester City
+  Everton vs Chelsea
+  Brentford vs Ipswich Town
+  Tottenham Hotspur vs Nottingham Forest
+  Arsenal vs Liverpool
+  Bournemouth vs Manchester City
+  Brighton & Hove Albion vs West Ham United
+  Newcastle United vs Crystal Palace
+
+Round 12
+  Manchester City vs Everton
+  Liverpool vs Manchester United
+  Brentford vs Bournemouth
+  Fulham vs Ipswich Town
+  West Ham United vs Tottenham Hotspur
+  Arsenal vs Newcastle United
+  Brighton & Hove Albion vs Aston Villa
+  Crystal Palace vs Chelsea
+  Nottingham Forest vs Leicester City
+
+Round 13
+  Manchester City vs Brighton & Hove Albion
+  Liverpool vs Brentford
+  Chelsea vs Arsenal
+  West Ham United vs Bournemouth
+  Crystal Palace vs Aston Villa
+  Ipswich Town vs Manchester United
+  Leicester City vs Tottenham Hotspur
+  Newcastle United vs Everton
+  Nottingham Forest vs Fulham
+
+Round 14
+  Aston Villa vs Arsenal
+  Manchester United vs Manchester City
+  Everton vs Liverpool
+  Chelsea vs West Ham United
+  Fulham vs Newcastle United
+  Tottenham Hotspur vs Brentford
+  Bournemouth vs Nottingham Forest
+  Brighton & Hove Albion vs Leicester City
+  Ipswich Town vs Crystal Palace
+
+Round 15
+  Aston Villa vs Chelsea
+  Manchester United vs Tottenham Hotspur
+  Liverpool vs Brighton & Hove Albion
+  Brentford vs Manchester City
+  West Ham United vs Everton
+  Arsenal vs Fulham
+  Bournemouth vs Newcastle United
+  Crystal Palace vs Nottingham Forest
+  Leicester City vs Ipswich Town
+
+Round 16
+  Manchester City vs West Ham United
+  Liverpool vs Aston Villa
+  Chelsea vs Fulham
+  Tottenham Hotspur vs Bournemouth
+  Brighton & Hove Albion vs Manchester United
+  Crystal Palace vs Brentford
+  Leicester City vs Everton
+  Newcastle United vs Ipswich Town
+  Nottingham Forest vs Arsenal
+
+Round 17
+  Aston Villa vs Tottenham Hotspur
+  Manchester City vs Leicester City
+  Everton vs Brighton & Hove Albion
+  Chelsea vs Manchester United
+  Fulham vs Liverpool
+  West Ham United vs Crystal Palace
+  Arsenal vs Bournemouth
+  Ipswich Town vs Nottingham Forest
+  Newcastle United vs Brentford
+
+Round 18
+  Manchester United vs Liverpool
+  Everton vs Newcastle United
+  Brentford vs Aston Villa
+  Fulham vs Nottingham Forest
+  Tottenham Hotspur vs Ipswich Town
+  Arsenal vs Manchester City
+  Bournemouth vs West Ham United
+  Brighton & Hove Albion vs Crystal Palace
+  Leicester City vs Chelsea
+
+Round 19
+  Aston Villa vs Brighton & Hove Albion
+  Manchester City vs Brentford
+  Liverpool vs Arsenal
+  Chelsea vs Everton
+  West Ham United vs Manchester United
+  Crystal Palace vs Leicester City
+  Ipswich Town vs Bournemouth
+  Newcastle United vs Fulham
+  Nottingham Forest vs Tottenham Hotspur
+
+Round 20
+  Aston Villa vs Nottingham Forest
+  Manchester United vs Arsenal
+  Everton vs Leicester City
+  Brentford vs Liverpool
+  Tottenham Hotspur vs Chelsea
+  West Ham United vs Newcastle United
+  Bournemouth vs Fulham
+  Brighton & Hove Albion vs Manchester City
+  Crystal Palace vs Ipswich Town
+
+Round 21
+  Manchester City vs Tottenham Hotspur
+  Liverpool vs Bournemouth
+  Chelsea vs Newcastle United
+  Fulham vs Manchester United
+  Arsenal vs Aston Villa
+  Brighton & Hove Albion vs Everton
+  Ipswich Town vs West Ham United
+  Leicester City vs Brentford
+  Nottingham Forest vs Crystal Palace
+
+Round 22
+  Aston Villa vs West Ham United
+  Manchester United vs Chelsea
+  Everton vs Manchester City
+  Brentford vs Nottingham Forest
+  Tottenham Hotspur vs Fulham
+  Arsenal vs Ipswich Town
+  Bournemouth vs Brighton & Hove Albion
+  Crystal Palace vs Liverpool
+  Newcastle United vs Leicester City
+
+Round 23
+  Manchester United vs Nottingham Forest
+  Everton vs Fulham
+  Chelsea vs Aston Villa
+  West Ham United vs Brentford
+  Bournemouth vs Arsenal
+  Brighton & Hove Albion vs Tottenham Hotspur
+  Crystal Palace vs Newcastle United
+  Ipswich Town vs Liverpool
+  Leicester City vs Manchester City
+
+Round 24
+  Manchester City vs Manchester United
+  Liverpool vs Everton
+  Brentford vs Crystal Palace
+  Fulham vs Brighton & Hove Albion
+  Tottenham Hotspur vs Aston Villa
+  West Ham United vs Chelsea
+  Leicester City vs Bournemouth
+  Newcastle United vs Arsenal
+  Nottingham Forest vs Ipswich Town
+
+Round 25
+  Aston Villa vs Manchester United
+  Manchester City vs Bournemouth
+  Everton vs Ipswich Town
+  Brentford vs Newcastle United
+  Fulham vs Chelsea
+  Arsenal vs Leicester City
+  Brighton & Hove Albion vs Liverpool
+  Crystal Palace vs Tottenham Hotspur
+  Nottingham Forest vs West Ham United
+
+Round 26
+  Aston Villa vs Crystal Palace
+  Manchester United vs Brentford
+  Liverpool vs Fulham
+  Chelsea vs Nottingham Forest
+  West Ham United vs Manchester City
+  Bournemouth vs Everton
+  Brighton & Hove Albion vs Arsenal
+  Ipswich Town vs Leicester City
+  Newcastle United vs Tottenham Hotspur
+
+Round 27
+  Manchester City vs Liverpool
+  Everton vs West Ham United
+  Chelsea vs Ipswich Town
+  Fulham vs Aston Villa
+  Tottenham Hotspur vs Manchester United
+  Arsenal vs Crystal Palace
+  Bournemouth vs Brentford
+  Leicester City vs Nottingham Forest
+  Newcastle United vs Brighton & Hove Albion
+
+Round 28
+  Aston Villa vs Team 4 (away)
+  Manchester United vs Newcastle United
+  Everton vs Arsenal
+  Brentford vs Chelsea
+  Tottenham Hotspur vs Leicester City
+  West Ham United vs Fulham
+  Brighton & Hove Albion vs Ipswich Town
+  Crystal Palace vs Manchester City
+  Nottingham Forest vs Bournemouth
+
+Round 29
+  Manchester United vs Brighton & Hove Albion
+  Liverpool vs Chelsea
+  Brentford vs Everton
+  Fulham vs Manchester City
+  Arsenal vs Nottingham Forest
+  Bournemouth vs Tottenham Hotspur
+  Crystal Palace vs West Ham United
+  Ipswich Town vs Newcastle United
+  Leicester City vs Aston Villa
+
+Round 30
+  Manchester City vs Aston Villa
+  Everton vs Nottingham Forest
+  Chelsea vs Crystal Palace
+  Tottenham Hotspur vs Liverpool
+  West Ham United vs Brighton & Hove Albion
+  Arsenal vs Brentford
+  Ipswich Town vs Fulham
+  Leicester City vs Manchester United
+  Newcastle United vs Bournemouth
+
+Round 31
+  Aston Villa vs Bournemouth
+  Manchester United vs Ipswich Town
+  Liverpool vs Leicester City
+  Chelsea vs Manchester City
+  Fulham vs Arsenal
+  Tottenham Hotspur vs West Ham United
+  Brighton & Hove Albion vs Brentford
+  Crystal Palace vs Everton
+  Nottingham Forest vs Newcastle United
+
+Round 32
+  Manchester United vs Crystal Palace
+  Everton vs Tottenham Hotspur
+  Brentford vs Fulham
+  West Ham United vs Arsenal
+  Bournemouth vs Chelsea
+  Ipswich Town vs Aston Villa
+  Leicester City vs Brighton & Hove Albion
+  Newcastle United vs Manchester City
+  Nottingham Forest vs Liverpool
+
+Round 33
+  Manchester City vs Ipswich Town
+  Everton vs Aston Villa
+  Brentford vs Tottenham Hotspur
+  Fulham vs Crystal Palace
+  West Ham United vs Leicester City
+  Arsenal vs Chelsea
+  Bournemouth vs Manchester United
+  Brighton & Hove Albion vs Nottingham Forest
+  Newcastle United vs Liverpool
+
+Round 34
+  Aston Villa vs Newcastle United
+  Manchester United vs Everton
+  Liverpool vs West Ham United
+  Chelsea vs Brighton & Hove Albion
+  Tottenham Hotspur vs Arsenal
+  Crystal Palace vs Bournemouth
+  Ipswich Town vs Brentford
+  Leicester City vs Fulham
+  Nottingham Forest vs Manchester City

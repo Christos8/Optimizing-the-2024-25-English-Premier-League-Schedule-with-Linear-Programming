@@ -1,0 +1,385 @@
+Result - Optimal solution found
+
+Objective value:                0.00000000
+Enumerated nodes:               0
+Total iterations:               0
+Time (CPU seconds):             11.99
+Time (Wallclock seconds):       11.99
+
+Option for printingOptions changed from normal to all
+Total time (CPU seconds):       12.13   (Wallclock seconds):       12.13
+
+Status: Optimal
+MatchDay 1
+Aston Villa vs Manchester United
+Manchester City vs Newcastle United
+Liverpool vs Tottenham Hotspur
+Chelsea vs Brighton & Hove Albion
+Brentford vs Leicester City
+West Ham United vs Everton
+Arsenal vs Fulham
+Bournemouth vs Nottingham Forest
+Ipswich Town vs Crystal Palace
+
+MatchDay 2
+Aston Villa vs Newcastle United
+Manchester United vs Leicester City
+Liverpool vs Crystal Palace
+Brentford vs Everton
+Fulham vs Tottenham Hotspur
+West Ham United vs Bournemouth
+Arsenal vs Manchester City
+Brighton & Hove Albion vs Nottingham Forest
+Ipswich Town vs Chelsea
+
+MatchDay 3
+Liverpool vs Manchester United
+Everton vs Aston Villa
+Chelsea vs Tottenham Hotspur
+Fulham vs Nottingham Forest
+West Ham United vs Leicester City
+Bournemouth vs Newcastle United
+Brighton & Hove Albion vs Arsenal
+Crystal Palace vs Brentford
+Ipswich Town vs Manchester City
+
+MatchDay 4
+Aston Villa vs Leicester City
+Everton vs Liverpool
+Chelsea vs Newcastle United
+Fulham vs Manchester United
+Tottenham Hotspur vs Arsenal
+West Ham United vs Nottingham Forest
+Bournemouth vs Crystal Palace
+Brighton & Hove Albion vs Manchester City
+Ipswich Town vs Brentford
+
+MatchDay 5
+Manchester United vs West Ham United
+Liverpool vs Aston Villa
+Brentford vs Brighton & Hove Albion
+Fulham vs Bournemouth
+Tottenham Hotspur vs Manchester City
+Ipswich Town vs Arsenal
+Leicester City vs Chelsea
+Newcastle United vs Crystal Palace
+Nottingham Forest vs Everton
+
+MatchDay 6
+Aston Villa vs Brighton & Hove Albion
+Manchester City vs Manchester United
+Fulham vs Chelsea
+Tottenham Hotspur vs Leicester City
+Arsenal vs Everton
+Bournemouth vs Brentford
+Crystal Palace vs West Ham United
+Ipswich Town vs Liverpool
+Newcastle United vs Nottingham Forest
+
+MatchDay 7
+Aston Villa vs Brentford
+Liverpool vs Newcastle United
+Everton vs Chelsea
+West Ham United vs Arsenal
+Bournemouth vs Manchester United
+Brighton & Hove Albion vs Ipswich Town
+Crystal Palace vs Fulham
+Leicester City vs Manchester City
+Nottingham Forest vs Tottenham Hotspur
+
+MatchDay 8
+Manchester City vs Everton
+Manchester United vs Nottingham Forest
+Chelsea vs West Ham United
+Brentford vs Fulham
+Tottenham Hotspur vs Brighton & Hove Albion
+Arsenal vs Liverpool
+Bournemouth vs Leicester City
+Crystal Palace vs Aston Villa
+Newcastle United vs Ipswich Town
+
+MatchDay 9
+Manchester United vs Arsenal
+Liverpool vs West Ham United
+Everton vs Brighton & Hove Albion
+Brentford vs Manchester City
+Fulham vs Newcastle United
+Tottenham Hotspur vs Aston Villa
+Crystal Palace vs Chelsea
+Ipswich Town vs Bournemouth
+Leicester City vs Nottingham Forest
+
+MatchDay 10
+Manchester City vs Liverpool
+Everton vs Manchester United
+Tottenham Hotspur vs Newcastle United
+West Ham United vs Aston Villa
+Arsenal vs Brentford
+Bournemouth vs Chelsea
+Brighton & Hove Albion vs Fulham
+Crystal Palace vs Nottingham Forest
+Leicester City vs Ipswich Town
+
+MatchDay 11
+Everton vs Newcastle United
+Chelsea vs Manchester City
+Brentford vs Liverpool
+Tottenham Hotspur vs Crystal Palace
+West Ham United vs Ipswich Town
+Bournemouth vs Aston Villa
+Brighton & Hove Albion vs Manchester United
+Leicester City vs Fulham
+Nottingham Forest vs Arsenal
+
+MatchDay 12
+Manchester City vs Aston Villa
+Manchester United vs Crystal Palace
+Tottenham Hotspur vs Brentford
+Bournemouth vs Arsenal
+Brighton & Hove Albion vs Liverpool
+Ipswich Town vs Fulham
+Leicester City vs Everton
+Newcastle United vs West Ham United
+Nottingham Forest vs Chelsea
+
+MatchDay 13
+Aston Villa vs Nottingham Forest
+Liverpool vs Bournemouth
+Brentford vs West Ham United
+Fulham vs Manchester City
+Tottenham Hotspur vs Everton
+Arsenal vs Chelsea
+Brighton & Hove Albion vs Newcastle United
+Crystal Palace vs Leicester City
+Ipswich Town vs Manchester United
+
+MatchDay 14
+Manchester United vs Tottenham Hotspur
+Liverpool vs Chelsea
+Fulham vs Aston Villa
+West Ham United vs Manchester City
+Arsenal vs Leicester City
+Brighton & Hove Albion vs Bournemouth
+Crystal Palace vs Everton
+Ipswich Town vs Nottingham Forest
+Newcastle United vs Brentford
+
+MatchDay 15
+Aston Villa vs Chelsea
+Brentford vs Manchester United
+Fulham vs Everton
+Tottenham Hotspur vs Ipswich Town
+West Ham United vs Brighton & Hove Albion
+Arsenal vs Crystal Palace
+Bournemouth vs Manchester City
+Leicester City vs Newcastle United
+Nottingham Forest vs Liverpool
+
+MatchDay 16
+Aston Villa vs Ipswich Town
+Manchester City vs Crystal Palace
+Manchester United vs Chelsea
+Liverpool vs Fulham
+Everton vs Bournemouth
+Brentford vs Nottingham Forest
+Tottenham Hotspur vs West Ham United
+Arsenal vs Newcastle United
+Brighton & Hove Albion vs Leicester City
+
+MatchDay 17
+Manchester City vs Nottingham Forest
+Manchester United vs Newcastle United
+Liverpool vs Leicester City
+Chelsea vs Brentford
+West Ham United vs Fulham
+Arsenal vs Aston Villa
+Bournemouth vs Tottenham Hotspur
+Crystal Palace vs Brighton & Hove Albion
+Ipswich Town vs Everton
+
+MatchDay 18
+Manchester United vs Fulham
+Everton vs Manchester City
+Brentford vs Chelsea
+Arsenal vs Tottenham Hotspur
+Brighton & Hove Albion vs West Ham United
+Crystal Palace vs Bournemouth
+Leicester City vs Liverpool
+Newcastle United vs Aston Villa
+Nottingham Forest vs Ipswich Town
+
+MatchDay 19
+Manchester City vs Arsenal
+Manchester United vs Ipswich Town
+Everton vs Fulham
+Chelsea vs Leicester City
+Brentford vs Tottenham Hotspur
+West Ham United vs Newcastle United
+Bournemouth vs Brighton & Hove Albion
+Crystal Palace vs Liverpool
+Nottingham Forest vs Aston Villa
+
+MatchDay 20
+Aston Villa vs Crystal Palace
+Fulham vs Ipswich Town
+Tottenham Hotspur vs Bournemouth
+West Ham United vs Liverpool
+Arsenal vs Manchester United
+Brighton & Hove Albion vs Chelsea
+Leicester City vs Brentford
+Newcastle United vs Everton
+Nottingham Forest vs Manchester City
+
+MatchDay 21
+Manchester City vs Leicester City
+Liverpool vs Everton
+Chelsea vs Aston Villa
+West Ham United vs Brentford
+Arsenal vs Bournemouth
+Crystal Palace vs Tottenham Hotspur
+Ipswich Town vs Brighton & Hove Albion
+Newcastle United vs Manchester United
+Nottingham Forest vs Fulham
+
+MatchDay 22
+Aston Villa vs West Ham United
+Manchester City vs Tottenham Hotspur
+Manchester United vs Bournemouth
+Liverpool vs Brentford
+Chelsea vs Nottingham Forest
+Fulham vs Arsenal
+Brighton & Hove Albion vs Everton
+Crystal Palace vs Ipswich Town
+Newcastle United vs Leicester City
+
+MatchDay 23
+Aston Villa vs Bournemouth
+Manchester City vs Brighton & Hove Albion
+Manchester United vs Brentford
+Everton vs Leicester City
+Chelsea vs Crystal Palace
+Fulham vs Liverpool
+Arsenal vs Ipswich Town
+Newcastle United vs Tottenham Hotspur
+Nottingham Forest vs West Ham United
+
+MatchDay 24
+Manchester City vs West Ham United
+Liverpool vs Ipswich Town
+Chelsea vs Everton
+Brentford vs Aston Villa
+Tottenham Hotspur vs Manchester United
+Crystal Palace vs Arsenal
+Leicester City vs Bournemouth
+Newcastle United vs Fulham
+Nottingham Forest vs Brighton & Hove Albion
+
+MatchDay 25
+Manchester United vs Aston Villa
+Liverpool vs Manchester City
+Everton vs West Ham United
+Brentford vs Ipswich Town
+Tottenham Hotspur vs Fulham
+Arsenal vs Brighton & Hove Albion
+Leicester City vs Crystal Palace
+Newcastle United vs Chelsea
+Nottingham Forest vs Bournemouth
+
+MatchDay 26
+Aston Villa vs Fulham
+Manchester United vs Manchester City
+Everton vs Brentford
+Chelsea vs Ipswich Town
+West Ham United vs Tottenham Hotspur
+Bournemouth vs Liverpool
+Leicester City vs Arsenal
+Newcastle United vs Brighton & Hove Albion
+Nottingham Forest vs Crystal Palace
+
+MatchDay 27
+Liverpool vs Arsenal
+Everton vs Tottenham Hotspur
+Chelsea vs Bournemouth
+Fulham vs Crystal Palace
+Brighton & Hove Albion vs Brentford
+Ipswich Town vs Aston Villa
+Leicester City vs West Ham United
+Newcastle United vs Manchester City
+Nottingham Forest vs Manchester United
+
+MatchDay 28
+Manchester City vs Bournemouth
+Everton vs Nottingham Forest
+Chelsea vs Fulham
+Brentford vs Arsenal
+Tottenham Hotspur vs Liverpool
+West Ham United vs Manchester United
+Brighton & Hove Albion vs Crystal Palace
+Ipswich Town vs Newcastle United
+Leicester City vs Aston Villa
+
+MatchDay 29
+Aston Villa vs Arsenal
+Manchester City vs Chelsea
+Manchester United vs Brighton & Hove Albion
+Liverpool vs Nottingham Forest
+Everton vs Ipswich Town
+Brentford vs Bournemouth
+Fulham vs West Ham United
+Crystal Palace vs Newcastle United
+Leicester City vs Tottenham Hotspur
+
+MatchDay 30
+Aston Villa vs Everton
+Chelsea vs Liverpool
+Brentford vs Newcastle United
+Fulham vs Brighton & Hove Albion
+Arsenal vs Nottingham Forest
+Bournemouth vs West Ham United
+Crystal Palace vs Manchester City
+Ipswich Town vs Tottenham Hotspur
+Leicester City vs Manchester United
+
+MatchDay 31
+Aston Villa vs Tottenham Hotspur
+Manchester City vs Fulham
+Liverpool vs Brighton & Hove Albion
+Everton vs Arsenal
+West Ham United vs Chelsea
+Crystal Palace vs Manchester United
+Ipswich Town vs Leicester City
+Newcastle United vs Bournemouth
+Nottingham Forest vs Brentford
+
+MatchDay 32
+Aston Villa vs Liverpool
+Manchester City vs Ipswich Town
+Chelsea vs Manchester United
+Fulham vs Brentford
+Tottenham Hotspur vs Nottingham Forest
+West Ham United vs Crystal Palace
+Bournemouth vs Everton
+Leicester City vs Brighton & Hove Albion
+Newcastle United vs Arsenal
+
+MatchDay 33
+Aston Villa vs Manchester City
+Manchester United vs Everton
+Chelsea vs Arsenal
+Brentford vs Crystal Palace
+Bournemouth vs Fulham
+Brighton & Hove Albion vs Tottenham Hotspur
+Ipswich Town vs West Ham United
+Newcastle United vs Liverpool
+Nottingham Forest vs Leicester City
+
+MatchDay 34
+Manchester City vs Brentford
+Manchester United vs Liverpool
+Everton vs Crystal Palace
+Fulham vs Leicester City
+Tottenham Hotspur vs Chelsea
+Arsenal vs West Ham United
+Bournemouth vs Ipswich Town
+Brighton & Hove Albion vs Aston Villa
+Nottingham Forest vs Newcastle United
